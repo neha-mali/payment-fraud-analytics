@@ -56,7 +56,7 @@ or 10am-12pm. These combined risk factors should trigger enhanced verification.
 
 ## Dashboard
 View interactive Tableau dashboard here:
-[Payment Fraud Analytics Dashboard] https://public.tableau.com/authoring/PaymentFraudAnalytics/PaymentFraudAnalyticsDashboard#1
+[Payment Fraud Analytics Dashboard] [https://public.tableau.com/authoring/PaymentFraudAnalytics/PaymentFraudAnalyticsDashboard#1](https://public.tableau.com/app/profile/neha.piraji.mali/viz/PaymentFraudAnalytics/PaymentFraudAnalyticsDashboard)
 
 ## Files
 - 01_fraud_eda.ipynb - Main analysis notebook
